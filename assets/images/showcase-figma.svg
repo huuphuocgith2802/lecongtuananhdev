@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <rect width="1280" height="800" fill="#F8FAFC"/>
+  <g opacity="0.5" stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 100H1280M0 200H1280M0 300H1280M0 400H1280M0 500H1280M0 600H1280M0 700H1280"/>
+    <path d="M160 0V800M320 0V800M480 0V800M640 0V800M800 0V800M960 0V800M1120 0V800"/>
+  </g>
+  <!-- Left Figma Component Sheet -->
+  <rect x="76" y="84" width="320" height="632" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="104" y="116" width="120" height="16" rx="4" fill="#111827"/>
+  <rect x="104" y="156" width="264" height="72" rx="12" fill="#F1F5F9" stroke="#2563EB" stroke-dasharray="5 5" stroke-width="1.5"/>
+  <rect x="122" y="176" width="108" height="32" rx="16" fill="#111827"/>
+  <rect x="244" y="176" width="108" height="32" rx="16" fill="#0D9488"/>
+  <!-- Color tokens -->
+  <circle cx="136" cy="284" r="24" fill="#111827"/>
+  <circle cx="204" cy="284" r="24" fill="#0D9488"/>
+  <circle cx="272" cy="284" r="24" fill="#2563EB"/>
+  <circle cx="340" cy="284" r="24" fill="#F59E0B"/>
+  <rect x="104" y="340" width="264" height="148" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="124" y="362" width="140" height="14" rx="4" fill="#111827"/>
+  <rect x="124" y="388" width="210" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="124" y="408" width="176" height="10" rx="5" fill="#CBD5E1"/>
+  <rect x="124" y="438" width="94" height="28" rx="14" fill="#2563EB"/>
+  <rect x="104" y="514" width="264" height="170" rx="14" fill="#111827"/>
+  <rect x="128" y="542" width="160" height="16" rx="4" fill="#F9FAFB"/>
+  <rect x="128" y="572" width="216" height="10" rx="5" fill="#64748B"/>
+  <rect x="128" y="616" width="120" height="34" rx="17" fill="#FBBF24"/>
+  <!-- Right Screen Prototype Frame -->
+  <rect x="524" y="116" width="676" height="568" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="556" y="148" width="612" height="52" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="580" y="168" width="96" height="12" rx="6" fill="#111827"/>
+  <rect x="1056" y="160" width="92" height="28" rx="14" fill="#111827"/>
+  <rect x="556" y="224" width="292" height="240" rx="16" fill="#0F172A"/>
+  <rect x="876" y="224" width="292" height="240" rx="16" fill="#F1F5F9" stroke="#E2E8F0"/>
+  <rect x="556" y="492" width="612" height="156" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <!-- Prototype noodle connector -->
+  <path d="M368 452C446 452 446 344 524 344" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="368" cy="452" r="6" fill="#2563EB"/>
+  <polygon points="524,344 510,336 510,352" fill="#2563EB"/>
+</svg>

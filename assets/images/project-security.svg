@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <g opacity="0.22" stroke="#3B82F6" stroke-width="1">
+    <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M0 600H1280"/>
+    <path d="M160 0V720M320 0V720M480 0V720M640 0V720M800 0V720M960 0V720M1120 0V720"/>
+  </g>
+  <!-- Security perimeter pillars -->
+  <rect x="330" y="180" width="64" height="360" rx="14" fill="#1E293B" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="886" y="180" width="64" height="360" rx="14" fill="#1E293B" stroke="#60A5FA" stroke-width="2.5"/>
+  <circle cx="362" cy="224" r="10" fill="#2563EB"/>
+  <circle cx="918" cy="224" r="10" fill="#2563EB"/>
+  <!-- Laser sensor beams -->
+  <line x1="394" y1="260" x2="886" y2="260" stroke="#38BDF8" stroke-width="3" stroke-dasharray="10 8"/>
+  <line x1="394" y1="350" x2="886" y2="350" stroke="#EF4444" stroke-width="3.5"/>
+  <line x1="394" y1="440" x2="886" y2="440" stroke="#38BDF8" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Central Shield Node -->
+  <circle cx="640" cy="350" r="120" fill="#2563EB" fill-opacity="0.16" stroke="#3B82F6" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M640 248L726 286V356C726 414 689 464 640 482C591 464 554 414 554 356V286L640 248Z" fill="#111827" stroke="#60A5FA" stroke-width="3.5"/>
+  <path d="M614 360L633 379L672 336" stroke="#10B981" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Status HUD -->
+  <rect x="92" y="84" width="230" height="68" rx="14" fill="#1E293B" stroke="#334155"/>
+  <circle cx="126" cy="118" r="8" fill="#10B981"/>
+  <rect x="148" y="106" width="136" height="10" rx="5" fill="#F8FAFC"/>
+  <rect x="148" y="124" width="96" height="8" rx="4" fill="#64748B"/>
+  <rect x="958" y="568" width="230" height="68" rx="14" fill="#1E293B" stroke="#334155"/>
+  <circle cx="992" cy="602" r="8" fill="#F59E0B"/>
+  <rect x="1014" y="590" width="136" height="10" rx="5" fill="#F8FAFC"/>
+  <rect x="1014" y="608" width="88" height="8" rx="4" fill="#64748B"/>
+</svg>

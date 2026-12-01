@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#EAECEF"/>
+  <!-- Editorial poster triptych -->
+  <rect x="120" y="96" width="316" height="528" rx="18" fill="#111827"/>
+  <circle cx="278" cy="260" r="88" fill="#0D9488"/>
+  <circle cx="318" cy="300" r="64" fill="#FBBF24" fill-opacity="0.88"/>
+  <rect x="160" y="420" width="236" height="24" rx="4" fill="#F9FAFB"/>
+  <rect x="160" y="460" width="170" height="14" rx="4" fill="#9CA3AF"/>
+  <rect x="160" y="544" width="110" height="34" rx="17" fill="#FFFFFF"/>
+
+  <rect x="482" y="96" width="316" height="528" rx="18" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <rect x="522" y="140" width="236" height="236" rx="16" fill="#EFF6FF"/>
+  <path d="M558 320L640 186L722 320H558Z" fill="#2563EB"/>
+  <rect x="522" y="416" width="236" height="24" rx="4" fill="#111827"/>
+  <rect x="522" y="456" width="180" height="14" rx="4" fill="#9CA3AF"/>
+  <rect x="522" y="544" width="110" height="34" rx="17" fill="#111827"/>
+
+  <rect x="844" y="96" width="316" height="528" rx="18" fill="#0D9488"/>
+  <rect x="884" y="140" width="236" height="180" rx="16" fill="#111827"/>
+  <circle cx="1002" cy="230" r="46" stroke="#FBBF24" stroke-width="4"/>
+  <rect x="884" y="366" width="236" height="24" rx="4" fill="#FFFFFF"/>
+  <rect x="884" y="406" width="168" height="14" rx="4" fill="#CCFBF1"/>
+  <rect x="884" y="544" width="120" height="34" rx="17" fill="#111827"/>
+</svg>

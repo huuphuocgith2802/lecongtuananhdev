@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F5F5F7"/>
+  <rect x="96" y="68" width="1088" height="584" rx="24" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+  <!-- Top search bar -->
+  <rect x="144" y="112" width="992" height="64" rx="32" fill="#F8FAFC" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="186" cy="144" r="14" stroke="#0D9488" stroke-width="3"/>
+  <rect x="218" y="137" width="220" height="14" rx="7" fill="#111827"/>
+  <rect x="500" y="130" width="140" height="28" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="660" y="130" width="140" height="28" rx="14" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="980" y="124" width="136" height="40" rx="20" fill="#0D9488"/>
+  <!-- Left 3D isometric architectural villa viewport -->
+  <rect x="144" y="208" width="620" height="396" rx="18" fill="#111827"/>
+  <polygon points="454,274 636,356 454,438 272,356" fill="#1E293B" stroke="#2DD4BF" stroke-width="2.5"/>
+  <polygon points="272,356 454,438 454,536 272,454" fill="#0F172A" stroke="#2DD4BF" stroke-width="2"/>
+  <polygon points="636,356 454,438 454,536 636,454" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="172" y="236" width="128" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12"/>
+  <circle cx="192" cy="250" r="5" fill="#FBBF24"/>
+  <rect x="206" y="246" width="76" height="8" rx="4" fill="#F8FAFC"/>
+  <!-- Right property cards -->
+  <rect x="796" y="208" width="340" height="184" rx="16" fill="#F8FAFC" stroke="#E5E7EB"/>
+  <rect x="820" y="232" width="110" height="136" rx="12" fill="#0D9488" fill-opacity="0.14" stroke="#0D9488"/>
+  <rect x="952" y="240" width="150" height="18" rx="5" fill="#111827"/>
+  <rect x="952" y="272" width="110" height="12" rx="6" fill="#9CA3AF"/>
+  <rect x="952" y="328" width="96" height="28" rx="14" fill="#111827"/>
+  <rect x="796" y="420" width="340" height="184" rx="16" fill="#F8FAFC" stroke="#E5E7EB"/>
+  <rect x="820" y="444" width="110" height="136" rx="12" fill="#2563EB" fill-opacity="0.12" stroke="#2563EB"/>
+  <rect x="952" y="452" width="150" height="18" rx="5" fill="#111827"/>
+  <rect x="952" y="484" width="124" height="12" rx="6" fill="#9CA3AF"/>
+  <rect x="952" y="540" width="96" height="28" rx="14" fill="#0D9488"/>
+</svg>

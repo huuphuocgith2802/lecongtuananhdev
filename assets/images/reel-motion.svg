@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <!-- Preview monitor -->
+  <rect x="180" y="64" width="920" height="390" rx="18" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+  <circle cx="640" cy="259" r="110" stroke="#0D9488" stroke-width="3" stroke-dasharray="14 8"/>
+  <polygon points="640,174 714,304 566,304" stroke="#FBBF24" stroke-width="3" fill="#0D9488" fill-opacity="0.18"/>
+  <rect x="210" y="94" width="110" height="28" rx="14" fill="#111827"/>
+  <circle cx="232" cy="108" r="5" fill="#EF4444"/>
+  <rect x="246" y="104" width="56" height="8" rx="4" fill="#F8FAFC"/>
+  <!-- Multi-track timeline -->
+  <rect x="84" y="486" width="1112" height="176" rx="16" fill="#111827" stroke="#1F2937" stroke-width="2"/>
+  <rect x="120" y="520" width="300" height="32" rx="8" fill="#2563EB"/>
+  <rect x="434" y="520" width="420" height="32" rx="8" fill="#0D9488"/>
+  <rect x="868" y="520" width="280" height="32" rx="8" fill="#3B82F6"/>
+  <rect x="160" y="566" width="480" height="28" rx="8" fill="#F59E0B" fill-opacity="0.85"/>
+  <rect x="654" y="566" width="440" height="28" rx="8" fill="#334155"/>
+  <!-- Audio waveform bars -->
+  <g stroke="#10B981" stroke-width="3" stroke-linecap="round">
+    <path d="M140 622V636M160 614V642M180 618V638M200 608V646M220 620V636M240 612V644M260 618V638M280 610V646M300 622V636M320 614V642"/>
+    <path d="M360 618V638M380 608V646M400 620V636M420 612V644M440 618V638M460 610V646M480 622V636M500 614V642"/>
+  </g>
+  <!-- Playhead -->
+  <line x1="640" y1="478" x2="640" y2="664" stroke="#FBBF24" stroke-width="3"/>
+  <polygon points="628,476 652,476 640,494" fill="#FBBF24"/>
+</svg>

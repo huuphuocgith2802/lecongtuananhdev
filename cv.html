@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV — Lê Công Tuấn Anh (MSSV: 125000005)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="cv.css" />
+</head>
+<body>
+  <!-- Toolbar (ẩn khi in / xuất PDF) -->
+  <div class="cv-toolbar">
+    <div class="cv-toolbar__inner">
+      <a href="index.html" class="cv-btn cv-btn--outline">
+        ← <span data-cv-i18n="back">Quay lại Portfolio</span>
+      </a>
+
+      <div class="cv-toolbar__actions">
+        <button type="button" class="lang-pill" id="cvLangToggle" aria-label="Switch Language">
+          <span class="lang-pill__opt is-active" data-lang-opt="vi">VI</span>
+          <span>/</span>
+          <span class="lang-pill__opt" data-lang-opt="en">EN</span>
+        </button>
+
+        <button type="button" class="cv-btn cv-btn--black" id="printCvBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span data-cv-i18n="printBtn">In / Lưu PDF</span>
+        </button>
+
+        <a href="assets/CV-Le-Cong-Tuan-Anh.pdf" download="CV-Le-Cong-Tuan-Anh.pdf" class="cv-btn cv-btn--teal">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-cv-i18n="downloadBtn">Tải CV PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Trang CV khổ A4 -->
+  <main class="cv-sheet-wrap">
+    <article class="cv-sheet">
+      <header class="cv-header">
+        <div class="cv-avatar">
+          <img src="assets/images/avatar-real.png" alt="Lê Công Tuấn Anh" />
+        </div>
+        <div>
+          <p class="cv-kicker" data-cv-i18n="kicker">HỒ SƠ NĂNG LỰC / CURRICULUM VITAE</p>
+          <h1 class="cv-name">LÊ CÔNG TUẤN ANH</h1>
+          <p class="cv-role" data-cv-i18n="role">
+            Web Developer (React &amp; Three.js) · Mạng máy tính · UI/UX Design (Figma) &amp; Dựng video
+          </p>
+          <div class="cv-contact-strip">
+            <span class="cv-contact-item"><strong>MSSV:</strong> 125000005</span>
+            <span class="cv-contact-item"><strong data-cv-i18n="phoneLabel">SĐT:</strong> 0384 222 942</span>
+            <span class="cv-contact-item"><strong data-cv-i18n="statusLabel">Trạng thái:</strong> <span data-cv-i18n="statusVal">Sẵn sàng nhận dự án / Thực tập</span></span>
+          </div>
+        </div>
+      </header>
+
+      <div class="cv-body">
+        <!-- Cột nội dung chính -->
+        <div class="cv-main">
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secSummary">MỤC TIÊU &amp; GIỚI THIỆU</h2>
+            <p class="cv-paragraph" data-cv-i18n="summaryText">
+              Mình là Lê Công Tuấn Anh (MSSV: 125000005), người đam mê công nghệ với định hướng kết hợp giữa lập trình web hiện đại (React, Three.js), nền tảng Mạng máy tính &amp; an ninh hệ thống cùng tư duy thiết kế giao diện (Figma) và dựng video trực quan. Mong muốn ứng tuyển vị trí Thực tập sinh / Junior Web Developer hoặc Creative Technologist để đóng góp vào những sản phẩm web mượt mà, ứng dụng thực tế cao.
+            </p>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secProjects">DỰ ÁN NỔI BẬT</h2>
+
+            <div class="cv-item">
+              <div class="cv-item__head">
+                <h3 class="cv-item__title" data-cv-i18n="p1Title">WEBSITE XÂY DỰNG (Build Website Xây dựng)</h3>
+                <span class="cv-item__meta">HTML5 · CSS3 · JS</span>
+              </div>
+              <p class="cv-item__sub" data-cv-i18n="p1Sub">Web Developer &amp; UI Designer</p>
+              <ul class="cv-bullets">
+                <li data-cv-i18n="p1b1">Thiết kế và lập trình website giới thiệu doanh nghiệp xây dựng, danh mục công trình và báo giá dịch vụ.</li>
+                <li data-cv-i18n="p1b2">Tối ưu bố cục chuẩn editorial, hiển thị responsive mượt mà trên Desktop, Tablet và Mobile.</li>
+              </ul>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item__head">
+                <h3 class="cv-item__title" data-cv-i18n="p2Title">CỔNG CHỐNG TRỘM AN NINH</h3>
+                <span class="cv-item__meta">Networking · IoT / Alert</span>
+              </div>
+              <p class="cv-item__sub" data-cv-i18n="p2Sub">System &amp; Security Logic</p>
+              <ul class="cv-bullets">
+                <li data-cv-i18n="p2b1">Xây dựng giải pháp cổng kiểm soát ra vào và giám sát an ninh tự động theo thời gian thực.</li>
+                <li data-cv-i18n="p2b2">Hỗ trợ phát hiện xâm nhập bất thường và kích hoạt cảnh báo kịp thời giúp bảo vệ khu vực an toàn.</li>
+              </ul>
+            </div>
+
+            <div class="cv-item">
+              <div class="cv-item__head">
+                <h3 class="cv-item__title" data-cv-i18n="p3Title">BẤT ĐỘNG SẢN DEV (Website Bất Động Sản)</h3>
+                <span class="cv-item__meta">React · Three.js · Figma</span>
+              </div>
+              <p class="cv-item__sub" data-cv-i18n="p3Sub">Frontend &amp; Interactive 3D</p>
+              <ul class="cv-bullets">
+                <li data-cv-i18n="p3b1">Phát triển nền tảng web bất động sản sử dụng React, Figma UI/UX và không gian 3D Three.js.</li>
+                <li data-cv-i18n="p3b2">Tối ưu trải nghiệm tìm kiếm dự án, xem mặt bằng và thông tin nhà đất trực quan cho khách hàng.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secCreative">UI/UX DESIGN &amp; VIDEO PRODUCTION</h2>
+            <ul class="cv-bullets">
+              <li data-cv-i18n="c1"><strong>Figma Design System &amp; Prototyping:</strong> Xây dựng Wireframe, Auto-Layout, bộ Component chuẩn hóa và Prototype tương tác trước khi code.</li>
+              <li data-cv-i18n="c2"><strong>3D Web Interactive:</strong> Thử nghiệm đồ họa 3D trên trình duyệt với quỹ đạo xoay mượt theo chuột, ánh sáng và chiều sâu không gian.</li>
+              <li data-cv-i18n="c3"><strong>Dựng &amp; biên tập video:</strong> Sản xuất video giới thiệu sản phẩm, key visual và showreel với nhịp dựng và chỉnh màu đồng nhất.</li>
+            </ul>
+          </section>
+        </div>
+
+        <!-- Cột thông tin bổ trợ -->
+        <aside class="cv-sidebar">
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secInfo">THÔNG TIN CÁ NHÂN</h2>
+            <div class="cv-info-list">
+              <div class="cv-info-row">
+                <span data-cv-i18n="infoNameLabel">Họ và tên</span>
+                <span>Lê Công Tuấn Anh</span>
+              </div>
+              <div class="cv-info-row">
+                <span>MSSV</span>
+                <span>125000005</span>
+              </div>
+              <div class="cv-info-row">
+                <span data-cv-i18n="infoPhoneLabel">Điện thoại</span>
+                <a href="tel:0384222942">0384 222 942</a>
+              </div>
+              <div class="cv-info-row">
+                <span>Email</span>
+                <span>email-cua-ban@example.com</span>
+              </div>
+              <div class="cv-info-row">
+                <span>GitHub / Portfolio</span>
+                <span>github.com/lecongtuananh</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secSkills">KỸ NĂNG CHUYÊN MÔN</h2>
+
+            <div class="cv-skill-group">
+              <h4 data-cv-i18n="sk1">Code &amp; Web Development</h4>
+              <div class="cv-tags">
+                <span class="cv-tag">HTML5 / CSS3</span>
+                <span class="cv-tag">JavaScript</span>
+                <span class="cv-tag">React</span>
+                <span class="cv-tag">Three.js</span>
+                <span class="cv-tag">Responsive UI</span>
+              </div>
+            </div>
+
+            <div class="cv-skill-group">
+              <h4 data-cv-i18n="sk2">Mạng máy tính &amp; Hệ thống</h4>
+              <div class="cv-tags">
+                <span class="cv-tag" data-cv-i18n="sk2a">Mạng máy tính</span>
+                <span class="cv-tag" data-cv-i18n="sk2b">Cấu hình &amp; vận hành</span>
+                <span class="cv-tag" data-cv-i18n="sk2c">An ninh hệ thống</span>
+              </div>
+            </div>
+
+            <div class="cv-skill-group">
+              <h4 data-cv-i18n="sk3">Thiết kế &amp; Dựng video</h4>
+              <div class="cv-tags">
+                <span class="cv-tag">Figma UI/UX</span>
+                <span class="cv-tag" data-cv-i18n="sk3b">Đồ họa trực quan</span>
+                <span class="cv-tag" data-cv-i18n="sk3c">Biên tập Video</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title" data-cv-i18n="secCerts">CHỨNG CHỈ</h2>
+            <div class="cv-cert">
+              <strong data-cv-i18n="cert1Title">Chứng chỉ Tin học</strong>
+              <p data-cv-i18n="cert1Desc">Thành thạo tin học ứng dụng, xử lý dữ liệu và công cụ văn phòng/kỹ thuật chuyên nghiệp.</p>
+            </div>
+            <div class="cv-cert">
+              <strong data-cv-i18n="cert2Title">Chứng chỉ TOEIC</strong>
+              <p data-cv-i18n="cert2Desc">Đạt chuẩn tiếng Anh quốc tế TOEIC, đọc hiểu tài liệu kỹ thuật và giao tiếp chuyên nghiệp.</p>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    (() => {
+      const CV_I18N = {
+        vi: {
+          back: 'Quay lại Portfolio',
+          printBtn: 'In / Lưu PDF',
+          downloadBtn: 'Tải CV PDF',
+          kicker: 'HỒ SƠ NĂNG LỰC / CURRICULUM VITAE',
+          role: 'Web Developer (React & Three.js) · Mạng máy tính · UI/UX Design (Figma) & Dựng video',
+          phoneLabel: 'SĐT:',
+          statusLabel: 'Trạng thái:',
+          statusVal: 'Sẵn sàng nhận dự án / Thực tập',
+          secSummary: 'MỤC TIÊU & GIỚI THIỆU',
+          summaryText:
+            'Mình là Lê Công Tuấn Anh (MSSV: 125000005), người đam mê công nghệ với định hướng kết hợp giữa lập trình web hiện đại (React, Three.js), nền tảng Mạng máy tính & an ninh hệ thống cùng tư duy thiết kế giao diện (Figma) và dựng video trực quan. Mong muốn ứng tuyển vị trí Thực tập sinh / Junior Web Developer hoặc Creative Technologist để đóng góp vào những sản phẩm web mượt mà, ứng dụng thực tế cao.',
+          secProjects: 'DỰ ÁN NỔI BẬT',
+          p1Title: 'WEBSITE XÂY DỰNG (Build Website Xây dựng)',
+          p1Sub: 'Web Developer & UI Designer',
+          p1b1: 'Thiết kế và lập trình website giới thiệu doanh nghiệp xây dựng, danh mục công trình và báo giá dịch vụ.',
+          p1b2: 'Tối ưu bố cục chuẩn editorial, hiển thị responsive mượt mà trên Desktop, Tablet và Mobile.',
+          p2Title: 'CỔNG CHỐNG TRỘM AN NINH',
+          p2Sub: 'System & Security Logic',
+          p2b1: 'Xây dựng giải pháp cổng kiểm soát ra vào và giám sát an ninh tự động theo thời gian thực.',
+          p2b2: 'Hỗ trợ phát hiện xâm nhập bất thường và kích hoạt cảnh báo kịp thời giúp bảo vệ khu vực an toàn.',
+          p3Title: 'BẤT ĐỘNG SẢN DEV (Website Bất Động Sản)',
+          p3Sub: 'Frontend & Interactive 3D',
+          p3b1: 'Phát triển nền tảng web bất động sản sử dụng React, Figma UI/UX và không gian 3D Three.js.',
+          p3b2: 'Tối ưu trải nghiệm tìm kiếm dự án, xem mặt bằng và thông tin nhà đất trực quan cho khách hàng.',
+          secCreative: 'UI/UX DESIGN & VIDEO PRODUCTION',
+          c1: 'Figma Design System & Prototyping: Xây dựng Wireframe, Auto-Layout, bộ Component chuẩn hóa và Prototype tương tác trước khi code.',
+          c2: '3D Web Interactive: Thử nghiệm đồ họa 3D trên trình duyệt với quỹ đạo xoay mượt theo chuột, ánh sáng và chiều sâu không gian.',
+          c3: 'Dựng & biên tập video: Sản xuất video giới thiệu sản phẩm, key visual và showreel với nhịp dựng và chỉnh màu đồng nhất.',
+          secInfo: 'THÔNG TIN CÁ NHÂN',
+          infoNameLabel: 'Họ và tên',
+          infoPhoneLabel: 'Điện thoại',
+          secSkills: 'KỸ NĂNG CHUYÊN MÔN',
+          sk1: 'Code & Web Development',
+          sk2: 'Mạng máy tính & Hệ thống',
+          sk2a: 'Mạng máy tính',
+          sk2b: 'Cấu hình & vận hành',
+          sk2c: 'An ninh hệ thống',
+          sk3: 'Thiết kế & Dựng video',
+          sk3b: 'Đồ họa trực quan',
+          sk3c: 'Biên tập Video',
+          secCerts: 'CHỨNG CHỈ',
+          cert1Title: 'Chứng chỉ Tin học',
+          cert1Desc: 'Thành thạo tin học ứng dụng, xử lý dữ liệu và công cụ văn phòng/kỹ thuật chuyên nghiệp.',
+          cert2Title: 'Chứng chỉ TOEIC',
+          cert2Desc: 'Đạt chuẩn tiếng Anh quốc tế TOEIC, đọc hiểu tài liệu kỹ thuật và giao tiếp chuyên nghiệp.'
+        },
+        en: {
+          back: 'Back to Portfolio',
+          printBtn: 'Print / Save PDF',
+          downloadBtn: 'Download CV PDF',
+          kicker: 'CURRICULUM VITAE / RESUME',
+          role: 'Web Developer (React & Three.js) · Networking · UI/UX Design (Figma) & Video Editing',
+          phoneLabel: 'Phone:',
+          statusLabel: 'Availability:',
+          statusVal: 'Available for Projects / Internship',
+          secSummary: 'PROFILE & OBJECTIVE',
+          summaryText:
+            "I'm Lê Công Tuấn Anh (Student ID: 125000005), a technology enthusiast combining modern web engineering (React, Three.js) and Computer Networking fundamentals with UI/UX design (Figma) and visual video production. Seeking an Internship or Junior Web Developer role to contribute to smooth, practical, user-centric digital products.",
+          secProjects: 'SELECTED PROJECTS',
+          p1Title: 'CONSTRUCTION CORPORATE WEBSITE',
+          p1Sub: 'Web Developer & UI Designer',
+          p1b1: 'Designed and developed a construction company website showcasing project portfolios and service quotations.',
+          p1b2: 'Built with a clean editorial layout and responsive behavior across Desktop, Tablet, and Mobile.',
+          p2Title: 'ANTI-THEFT SECURITY GATE',
+          p2Sub: 'System & Security Logic',
+          p2b1: 'Engineered an automated access-control gate and real-time perimeter security monitoring workflow.',
+          p2b2: 'Detects unauthorized intrusion events and triggers instant security alerts.',
+          p3Title: 'REAL ESTATE DEV PLATFORM',
+          p3Sub: 'Frontend & Interactive 3D',
+          p3b1: 'Developed a modern real estate web platform built with React, Figma UI/UX, and Three.js visualization.',
+          p3b2: 'Streamlined project discovery, floorplan inspection, and property browsing experience.',
+          secCreative: 'UI/UX DESIGN & VIDEO PRODUCTION',
+          c1: 'Figma Design System & Prototyping: Structured wireframes, Auto-Layout components, and interactive flows prior to code.',
+          c2: '3D Web Interactive: Real-time browser 3D scenes with cursor-reactive orbit, depth lighting, and smooth motion.',
+          c3: 'Video Editing & Production: Product intro videos, key visuals, and showreels edited with cohesive pacing and color grading.',
+          secInfo: 'PERSONAL DETAILS',
+          infoNameLabel: 'Full Name',
+          infoPhoneLabel: 'Phone',
+          secSkills: 'CORE SKILLS',
+          sk1: 'Code & Web Development',
+          sk2: 'Networking & Systems',
+          sk2a: 'Computer Networking',
+          sk2b: 'Config & Operations',
+          sk2c: 'System Security',
+          sk3: 'Design & Video Production',
+          sk3b: 'Visual Design',
+          sk3c: 'Video Editing',
+          secCerts: 'CERTIFICATIONS',
+          cert1Title: 'Informatics Certificate',
+          cert1Desc: 'Applied informatics, structured data handling, and professional technical tooling.',
+          cert2Title: 'TOEIC Certificate',
+          cert2Desc: 'Certified international English proficiency for technical documentation and workplace communication.'
+        }
+      };
+
+      let lang = localStorage.getItem('portfolio_lang') === 'en' ? 'en' : 'vi';
+      const toggle = document.getElementById('cvLangToggle');
+      const printBtn = document.getElementById('printCvBtn');
+
+      function apply(nextLang) {
+        lang = nextLang;
+        localStorage.setItem('portfolio_lang', lang);
+        document.documentElement.lang = lang;
+        const dict = CV_I18N[lang];
+        document.querySelectorAll('[data-cv-i18n]').forEach((el) => {
+          const k = el.getAttribute('data-cv-i18n');
+          if (dict[k]) el.textContent = dict[k];
+        });
+        toggle.querySelectorAll('[data-lang-opt]').forEach((opt) => {
+          opt.classList.toggle('is-active', opt.getAttribute('data-lang-opt') === lang);
+        });
+      }
+
+      toggle.addEventListener('click', () => apply(lang === 'vi' ? 'en' : 'vi'));
+      printBtn.addEventListener('click', () => window.print());
+      apply(lang);
+    })();
+  </script>
+</body>
+</html>

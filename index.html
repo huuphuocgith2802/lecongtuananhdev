@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Công Tuấn Anh — Portfolio &amp; CV</title>
+  <meta name="description" content="Portfolio cá nhân của Lê Công Tuấn Anh (MSSV: 125000005) — Web Developer (React &amp; Three.js), Mạng máy tính, UI/UX Design (Figma) &amp; Dựng video." />
+
+  <!-- Google Fonts: Anton (Display condensed, hỗ trợ tiếng Việt) & Plus Jakarta Sans (Body hiện đại) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       [A] STICKY NAVBAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__brand">LÊ CÔNG TUẤN ANH</a>
+
+      <nav class="navbar__nav" aria-label="Primary Navigation">
+        <a href="#about" class="navbar__link" data-i18n="nav.about">About</a>
+        <a href="#achievements" class="navbar__link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#skills" class="navbar__link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="navbar__link" data-i18n="nav.projects">Projects</a>
+        <a href="#showcase" class="navbar__link" data-i18n="nav.showcase">Showcase</a>
+        <a href="cv.html" class="navbar__link" data-i18n="nav.cv">Tải CV</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch Language">
+          <span class="lang-toggle__opt is-active" data-lang-opt="vi">VI</span>
+          <span class="lang-toggle__divider">/</span>
+          <span class="lang-toggle__opt" data-lang-opt="en">EN</span>
+        </button>
+
+        <a href="#contact" class="btn btn--pill btn--black navbar__cta" data-i18n="nav.contact">Contact Me</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu__inner">
+        <a href="#about" class="mobile-menu__link" data-i18n="nav.about">About</a>
+        <a href="#achievements" class="mobile-menu__link" data-i18n="nav.achievements">Achievements</a>
+        <a href="#skills" class="mobile-menu__link" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" class="mobile-menu__link" data-i18n="nav.projects">Projects</a>
+        <a href="#showcase" class="mobile-menu__link" data-i18n="nav.showcase">Showcase</a>
+        <a href="cv.html" class="mobile-menu__link" data-i18n="nav.cv">Tải CV</a>
+        <a href="#contact" class="btn btn--pill btn--black mobile-menu__cta" data-i18n="nav.contact">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         [B] HERO SECTION (100vh + Interactive Portrait Mask)
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <!-- Cột trái: Tên siêu lớn + 3 dòng info + Nút Swap Layer -->
+        <div class="hero__left">
+          <div class="hero__eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="hero.eyebrow">PORTFOLIO / CV CÁ NHÂN</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span>LÊ CÔNG</span>
+            <span>TUẤN ANH</span>
+          </h1>
+
+          <ul class="hero__meta-list">
+            <li class="hero__meta-item">
+              <span class="hero__meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
+              </span>
+              <span><strong>MSSV:</strong> 125000005</span>
+            </li>
+            <li class="hero__meta-item">
+              <span class="hero__meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <span>Web Developer (React &amp; Three.js)</span>
+            </li>
+            <li class="hero__meta-item">
+              <span class="hero__meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </span>
+              <span data-i18n="hero.role3">UI/UX Design (Figma), Mạng máy tính &amp; Dựng video</span>
+            </li>
+          </ul>
+
+          <div class="hero__swap-wrap">
+            <button type="button" class="btn btn--pill btn--outline swap-btn" id="swapLayerBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+              <span data-i18n="hero.swapBtn">Đổi lớp ảnh</span>
+            </button>
+            <span class="hero__layer-badge" id="layerStateLabel" data-i18n="hero.layerRealTop">Ảnh thật → Rê chuột để lộ nét chì</span>
+          </div>
+        </div>
+
+        <!-- Chính giữa: Chân dung 2 lớp chồng khít + Canvas Organic Mask -->
+        <!-- HƯỚNG DẪN THAY ẢNH:
+             Thay thế đường dẫn tại data-real-src và data-art-src bên dưới:
+             - assets/images/avatar-real.png : Ảnh chân dung thật đã tách nền (PNG trong suốt)
+             - assets/images/avatar-art.png  : Ảnh chân dung phong cách vẽ chì/nghệ thuật cùng góc mặt & kích thước -->
+        <div class="hero__center">
+          <div
+            class="portrait-stage"
+            id="portraitStage"
+            data-real-src="assets/images/avatar-real.png"
+            data-art-src="assets/images/avatar-art.png"
+            aria-label="Chân dung tương tác của Lê Công Tuấn Anh"
+          >
+            <div class="portrait-stage__halo" aria-hidden="true"></div>
+            <canvas class="portrait-stage__canvas" id="portraitCanvas"></canvas>
+
+            <!-- Fallback tĩnh khi chưa tải JS hoặc trong lúc ảnh đang load -->
+            <img
+              src="assets/images/avatar-real.png"
+              alt="Lê Công Tuấn Anh Portrait"
+              class="portrait-stage__fallback"
+              id="portraitFallback"
+            />
+
+            <div class="portrait-stage__hint" id="portraitHint">
+              <span class="hint-pulse"></span>
+              <span data-i18n="hero.hint">Di chuyển chuột hoặc chạm để khám phá</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột phải: Thông tin nhanh tối giản -->
+        <aside class="hero__right">
+          <div class="quick-card">
+            <div class="quick-card__row">
+              <span class="quick-card__label" data-i18n="hero.quickIdLabel">MSSV</span>
+              <span class="quick-card__value">125000005</span>
+            </div>
+            <div class="quick-card__row">
+              <span class="quick-card__label" data-i18n="hero.quickPhoneLabel">SĐT</span>
+              <a href="tel:0384222942" class="quick-card__value quick-card__link">0384 222 942</a>
+            </div>
+            <div class="quick-card__status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status">Sẵn sàng nhận dự án / Thực tập</span>
+            </div>
+            <div class="quick-card__cv-actions">
+              <a href="cv.html" class="btn btn--pill btn--black btn--sm quick-card__cv-btn" data-i18n="hero.viewCvBtn">
+                Trang tải CV →
+              </a>
+              <a href="assets/CV-Le-Cong-Tuan-Anh.pdf" download="CV-Le-Cong-Tuan-Anh.pdf" class="btn btn--pill btn--teal btn--sm quick-card__cv-btn" data-i18n="hero.dlPdfBtn">
+                Tải PDF
+              </a>
+            </div>
+          </div>
+
+          <a href="#projects" class="hero__scroll-cue" aria-label="Cuộn xuống xem thêm">
+            <span data-i18n="hero.scroll">CUỘN XUỐNG</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [C] ABOUT SECTION (Dải băng nền tối #111827)
+         ========================================================= -->
+    <section class="about-band section" id="about">
+      <div class="container about-band__grid">
+        <div class="about-band__bio reveal">
+          <span class="section-kicker section-kicker--light" data-i18n="about.kicker">GIỚI THIỆU BẢN THÂN</span>
+          <h2 class="section-title section-title--light" data-i18n="about.title">ABOUT ME</h2>
+          <p class="about-band__text" data-i18n="about.bio">
+            Mình là Lê Công Tuấn Anh (MSSV: 125000005), một người đam mê công nghệ với định hướng kết hợp giữa lập trình hiện đại và tư duy thẩm mỹ sáng tạo. Bên cạnh nền tảng về Code (React, Three.js) và Mạng máy tính, mình còn thiết kế giao diện trên Figma và dựng video để kể câu chuyện sản phẩm một cách trực quan nhất. Mình luôn hướng tới việc xây dựng những sản phẩm web mượt mà, ứng dụng thực tế cao và tối ưu trải nghiệm người dùng.
+          </p>
+        </div>
+
+        <div class="about-band__info reveal" data-delay="120">
+          <div class="info-grid">
+            <div class="info-grid__item">
+              <span class="info-grid__label" data-i18n="about.labelName">Họ và tên</span>
+              <span class="info-grid__value">Lê Công Tuấn Anh</span>
+            </div>
+            <div class="info-grid__item">
+              <span class="info-grid__label" data-i18n="about.labelId">MSSV</span>
+              <span class="info-grid__value">125000005</span>
+            </div>
+            <div class="info-grid__item">
+              <span class="info-grid__label" data-i18n="about.labelPhone">Số điện thoại</span>
+              <a href="tel:0384222942" class="info-grid__value info-grid__link">0384 222 942</a>
+            </div>
+            <div class="info-grid__item">
+              <span class="info-grid__label" data-i18n="about.labelFocus">Định hướng</span>
+              <span class="info-grid__value" data-i18n="about.valueFocus">Web Development (React, Three.js), Networking &amp; Creative Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [D] ACHIEVEMENTS SECTION (Thành tựu & Chứng chỉ)
+         ========================================================= -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="achievements.kicker">THÀNH TỰU &amp; CHỨNG CHỈ</span>
+          <h2 class="section-title">ACHIEVEMENTS</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Chứng chỉ 1: Tin học -->
+          <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/cert-it.svg" bằng ảnh chứng chỉ Tin học thực tế của bạn -->
+          <article class="card achievement-card reveal">
+            <div class="achievement-card__media">
+              <img src="assets/images/cert-it.svg" alt="Chứng chỉ Tin học" loading="lazy" />
+            </div>
+            <div class="achievement-card__body">
+              <span class="badge-accent badge-accent--blue" data-i18n="achievements.itTag">CHỨNG CHỈ CHUYÊN MÔN</span>
+              <h3 class="achievement-card__title" data-i18n="achievements.itTitle">CHỨNG CHỈ TIN HỌC</h3>
+              <p class="achievement-card__desc" data-i18n="achievements.itDesc">
+                Nắm vững kỹ năng tin học ứng dụng, xử lý dữ liệu và công cụ văn phòng/kỹ thuật chuyên nghiệp.
+              </p>
+              <button type="button" class="btn btn--pill btn--black" data-modal-trigger="cert-it" data-i18n="common.viewDetails">
+                Xem chi tiết
+              </button>
+            </div>
+          </article>
+
+          <!-- Chứng chỉ 2: TOEIC -->
+          <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/cert-toeic.svg" bằng ảnh chứng chỉ TOEIC thực tế của bạn -->
+          <article class="card achievement-card reveal" data-delay="120">
+            <div class="achievement-card__media">
+              <img src="assets/images/cert-toeic.svg" alt="Chứng chỉ TOEIC" loading="lazy" />
+            </div>
+            <div class="achievement-card__body">
+              <span class="badge-accent badge-accent--teal" data-i18n="achievements.toeicTag">NGOẠI NGỮ QUỐC TẾ</span>
+              <h3 class="achievement-card__title" data-i18n="achievements.toeicTitle">CHỨNG CHỈ TOEIC</h3>
+              <p class="achievement-card__desc" data-i18n="achievements.toeicDesc">
+                Đạt chuẩn năng lực tiếng Anh quốc tế TOEIC, hỗ trợ đọc hiểu tài liệu kỹ thuật, giao tiếp và làm việc trong môi trường chuyên nghiệp.
+              </p>
+              <button type="button" class="btn btn--pill btn--black" data-modal-trigger="cert-toeic" data-i18n="common.viewDetails">
+                Xem chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [E] SKILLS SECTION (Bento Cards 3 Cột)
+         ========================================================= -->
+    <section class="section section--tinted" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="skills.kicker">NĂNG LỰC CHUYÊN MÔN</span>
+          <h2 class="section-title">SKILLS</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Cột 1: Code & Web Development -->
+          <article class="card skill-card reveal">
+            <div class="skill-card__media">
+              <img src="assets/images/skill-code.jpg" alt="Code &amp; Web Development" loading="lazy" />
+            </div>
+            <div class="skill-card__inner">
+              <div class="skill-card__head">
+                <span class="skill-card__index">01</span>
+                <h3 class="skill-card__title" data-i18n="skills.c1Title">CODE &amp; WEB DEVELOPMENT</h3>
+                <p class="skill-card__desc" data-i18n="skills.c1Desc">
+                  Xây dựng giao diện web tương tác cao, hiệu năng mượt mà từ nền tảng Frontend đến đồ họa 3D thời gian thực.
+                </p>
+              </div>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                  <span>Code (HTML5, CSS3, JavaScript)</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-60 12 12)"/></svg>
+                  <span>React</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                  <span data-i18n="skills.c1Item3">Three.js (đồ họa &amp; tương tác 3D trên web)</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                  <span>Responsive UI</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Cột 2: Mạng máy tính & Hệ thống -->
+          <article class="card skill-card reveal" data-delay="100">
+            <div class="skill-card__media">
+              <img src="assets/images/skill-network.jpg" alt="Mạng máy tính &amp; Hệ thống" loading="lazy" />
+            </div>
+            <div class="skill-card__inner">
+              <div class="skill-card__head">
+                <span class="skill-card__index">02</span>
+                <h3 class="skill-card__title" data-i18n="skills.c2Title">MẠNG MÁY TÍNH &amp; HỆ THỐNG</h3>
+                <p class="skill-card__desc" data-i18n="skills.c2Desc">
+                  Hiểu rõ kiến trúc truyền thông dữ liệu, cấu hình hạ tầng mạng và tư duy bảo vệ an toàn hệ thống.
+                </p>
+              </div>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><line x1="12" y1="8" x2="5" y2="16"/><line x1="12" y1="8" x2="19" y2="16"/></svg>
+                  <span data-i18n="skills.c2Item1">Mạng máy tính (Computer Networking)</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                  <span data-i18n="skills.c2Item2">Cấu hình &amp; vận hành mạng</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  <span data-i18n="skills.c2Item3">Tư duy giải pháp an ninh hệ thống</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Cột 3: Thiết kế & Dựng video -->
+          <article class="card skill-card reveal" data-delay="200">
+            <div class="skill-card__media">
+              <img src="assets/images/skill-design.jpg" alt="Thiết kế &amp; Dựng video" loading="lazy" />
+            </div>
+            <div class="skill-card__inner">
+              <div class="skill-card__head">
+                <span class="skill-card__index">03</span>
+                <h3 class="skill-card__title" data-i18n="skills.c3Title">THIẾT KẾ &amp; DỰNG VIDEO</h3>
+                <p class="skill-card__desc" data-i18n="skills.c3Desc">
+                  Kết hợp tư duy thị giác, tạo mẫu UI/UX trên Figma và biên tập video kể chuyện sản phẩm trực quan.
+                </p>
+              </div>
+              <ul class="skill-badges">
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+                  <span>Figma (UI/UX Design &amp; Prototyping)</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                  <span data-i18n="skills.c3Item2">Thiết kế đồ họa trực quan</span>
+                </li>
+                <li class="skill-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                  <span data-i18n="skills.c3Item3">Dựng &amp; biên tập video</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [F] PROJECTS SECTION (1 Thẻ Nổi Bật + 2 Thẻ Bên Dưới)
+         ========================================================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="projects.kicker">DỰ ÁN NỔI BẬT</span>
+          <h2 class="section-title">PROJECTS</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Dự án 1 (Featured full width) -->
+          <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/project-construction.jpg" bằng ảnh chụp dự án của bạn -->
+          <article class="card project-card project-card--featured reveal">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-construction.jpg" alt="Website Xây Dựng" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Responsive UI</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p1Title">WEBSITE XÂY DỰNG</h3>
+              <p class="project-card__subtitle" data-i18n="projects.p1Sub">Build Website Xây dựng</p>
+              <p class="project-card__desc" data-i18n="projects.p1Desc">
+                Thiết kế và lập trình website giới thiệu doanh nghiệp xây dựng, danh mục công trình, báo giá dịch vụ với bố cục chuyên nghiệp, chuẩn responsive trên mọi thiết bị.
+              </p>
+              <button type="button" class="btn btn--pill btn--teal" data-modal-trigger="proj-construction" data-i18n="projects.detailsBtn">
+                DETAILS →
+              </button>
+            </div>
+          </article>
+
+          <!-- Dự án 2 -->
+          <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/project-security.jpg" bằng ảnh dự án cổng chống trộm an ninh -->
+          <article class="card project-card reveal">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-security.jpg" alt="Cổng Chống Trộm An Ninh" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">Networking</span>
+                <span class="tag">IoT / Sensor</span>
+                <span class="tag">Security Alert</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p2Title">CỔNG CHỐNG TRỘM AN NINH</h3>
+              <p class="project-card__desc" data-i18n="projects.p2Desc">
+                Xây dựng giải pháp cổng chống trộm và giám sát an ninh tự động, hỗ trợ phát hiện xâm nhập và kích hoạt cảnh báo kịp thời giúp bảo vệ khu vực an toàn.
+              </p>
+              <button type="button" class="btn btn--pill btn--blue" data-modal-trigger="proj-security" data-i18n="projects.detailsBtn">
+                DETAILS →
+              </button>
+            </div>
+          </article>
+
+          <!-- Dự án 3 -->
+          <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/project-realestate.jpg" bằng ảnh Website Bất Động Sản -->
+          <article class="card project-card reveal" data-delay="120">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-realestate.jpg" alt="Bất Động Sản Dev" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="tag">React</span>
+                <span class="tag">Three.js</span>
+                <span class="tag">Figma UI</span>
+              </div>
+              <h3 class="project-card__title" data-i18n="projects.p3Title">BẤT ĐỘNG SẢN DEV</h3>
+              <p class="project-card__desc" data-i18n="projects.p3Desc">
+                Phát triển nền tảng web bất động sản hiện đại sử dụng React &amp; Three.js/Figma UI, tối ưu tìm kiếm dự án, xem thông tin nhà đất trực quan và nâng cao trải nghiệm khách hàng.
+              </p>
+              <button type="button" class="btn btn--pill btn--teal" data-modal-trigger="proj-realestate" data-i18n="projects.detailsBtn">
+                DETAILS →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [G] CREATIVE SHOWCASE (UI/UX & Video Production)
+         ========================================================= -->
+    <section class="section section--tinted" id="showcase">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="showcase.kicker">UI/UX &amp; VIDEO PRODUCTION</span>
+          <h2 class="section-title">CREATIVE SHOWCASE</h2>
+        </div>
+
+        <!-- Tiểu mục 1: FEATURED UI & 3D WEB (So le trái-phải) -->
+        <div class="showcase-sub">
+          <h3 class="showcase-sub__heading reveal" data-i18n="showcase.sub1Title">FEATURED UI &amp; 3D WEB</h3>
+
+          <div class="showcase-rows">
+            <!-- Hàng 1: Figma UI Design -->
+            <article class="card showcase-row reveal">
+              <div class="showcase-row__visual">
+                <!-- HƯỚNG DẪN THAY ẢNH: Thay src="assets/images/showcase-figma.jpg" bằng ảnh thiết kế Figma của bạn -->
+                <img src="assets/images/showcase-figma.jpg" alt="Figma Design System &amp; Prototype" loading="lazy" />
+              </div>
+              <div class="showcase-row__content">
+                <span class="badge-accent badge-accent--blue">FIGMA UI / UX</span>
+                <h4 class="showcase-row__title" data-i18n="showcase.ui1Title">HỆ THỐNG GIAO DIỆN &amp; PROTOTYPE FIGMA</h4>
+                <p class="showcase-row__desc" data-i18n="showcase.ui1Desc">
+                  Thiết kế Wireframe, Design System chuẩn Component, Auto-Layout và Interactive Prototype tối ưu luồng trải nghiệm người dùng cho ứng dụng web hiện đại.
+                </p>
+                <button type="button" class="btn btn--pill btn--blue" data-modal-trigger="demo-figma" data-i18n="showcase.liveDemoBtn">
+                  LIVE DEMO →
+                </button>
+              </div>
+            </article>
+
+            <!-- Hàng 2: Interactive React & Three.js (đảo chiều) -->
+            <article class="card showcase-row showcase-row--reverse reveal">
+              <div class="showcase-row__visual showcase-row__visual--canvas">
+                <canvas id="mini3dCanvas" aria-label="Interactive 3D Geometric Preview"></canvas>
+                <span class="canvas-chip">INTERACTIVE 3D CANVAS</span>
+              </div>
+              <div class="showcase-row__content">
+                <span class="badge-accent badge-accent--teal">REACT &amp; THREE.JS</span>
+                <h4 class="showcase-row__title" data-i18n="showcase.ui2Title">ĐỒ HỌA WEB 3D &amp; TƯƠNG TÁC THỜI GIAN THỰC</h4>
+                <p class="showcase-row__desc" data-i18n="showcase.ui2Desc">
+                  Thử nghiệm không gian 3D tương tác trực tiếp trên trình duyệt với quỹ đạo xoay mượt theo chuột, ánh sáng động và hiệu ứng thị giác tối giản.
+                </p>
+                <button type="button" class="btn btn--pill btn--teal" data-modal-trigger="demo-3d" data-i18n="showcase.liveDemoBtn">
+                  LIVE DEMO →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tiểu mục 2: DESIGN & VIDEO REEL (Dải 3 khung ngang) -->
+        <div class="showcase-sub showcase-sub--reel">
+          <div class="reel-header reveal">
+            <div>
+              <h3 class="showcase-sub__heading" data-i18n="showcase.sub2Title">DESIGN &amp; VIDEO REEL</h3>
+              <p class="reel-header__desc" data-i18n="showcase.reelIntro">
+                Tuyển tập các sản phẩm thiết kế thị giác, motion intro và video kể chuyện sản phẩm được biên tập chỉn chu về nhịp điệu và màu sắc.
+              </p>
+            </div>
+          </div>
+
+          <div class="reel-grid">
+            <!-- Reel 1 -->
+            <article class="card reel-card reveal">
+              <div class="reel-card__thumb">
+                <img src="assets/images/reel-motion.jpg" alt="Product Motion Intro" loading="lazy" />
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__tag">MOTION &amp; EDIT</span>
+                <h4 class="reel-card__title" data-i18n="showcase.r1Title">VIDEO GIỚI THIỆU SẢN PHẨM</h4>
+                <button type="button" class="btn btn--pill btn--outline btn--sm" data-modal-trigger="reel-1" data-i18n="showcase.previewBtn">
+                  Xem trước →
+                </button>
+              </div>
+            </article>
+
+            <!-- Reel 2 -->
+            <article class="card reel-card reveal" data-delay="100">
+              <div class="reel-card__thumb">
+                <img src="assets/images/reel-visual.jpg" alt="Brand Visual &amp; Poster" loading="lazy" />
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__tag">GRAPHIC DESIGN</span>
+                <h4 class="reel-card__title" data-i18n="showcase.r2Title">BỘ NHẬN DIỆN &amp; KEY VISUAL</h4>
+                <button type="button" class="btn btn--pill btn--outline btn--sm" data-modal-trigger="reel-2" data-i18n="showcase.previewBtn">
+                  Xem trước →
+                </button>
+              </div>
+            </article>
+
+            <!-- Reel 3 -->
+            <article class="card reel-card reveal" data-delay="200">
+              <div class="reel-card__thumb">
+                <img src="assets/images/reel-showreel.jpg" alt="3D Web &amp; Architecture Reel" loading="lazy" />
+                <span class="reel-card__play" aria-hidden="true">▶</span>
+              </div>
+              <div class="reel-card__body">
+                <span class="reel-card__tag">VIDEO REEL</span>
+                <h4 class="reel-card__title" data-i18n="showcase.r3Title">SHOWREEL DỰNG PHIM &amp; UI</h4>
+                <button type="button" class="btn btn--pill btn--outline btn--sm" data-modal-trigger="reel-3" data-i18n="showcase.previewBtn">
+                  Xem trước →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         [H] CONTACT & FOOTER
+         ========================================================= -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="card contact-card reveal">
+          <div class="contact-card__left">
+            <span class="section-kicker" data-i18n="contact.kicker">KẾT NỐI &amp; HỢP TÁC</span>
+            <h2 class="section-title" data-i18n="contact.title">LET'S WORK TOGETHER</h2>
+            <p class="contact-card__lead" data-i18n="contact.lead">
+              Luôn sẵn sàng trao đổi về cơ hội thực tập, dự án Web (React / Three.js), Mạng máy tính hoặc Thiết kế &amp; Dựng video.
+            </p>
+
+            <div class="contact-identity">
+              <strong>Lê Công Tuấn Anh</strong>
+              <span>MSSV: 125000005</span>
+            </div>
+
+            <div class="contact-cv-bar">
+              <a href="cv.html" class="btn btn--pill btn--black" data-i18n="contact.openCvBtn">
+                Xem trang CV →
+              </a>
+              <a href="assets/CV-Le-Cong-Tuan-Anh.pdf" download="CV-Le-Cong-Tuan-Anh.pdf" class="btn btn--pill btn--teal" data-i18n="contact.downloadCvBtn">
+                Tải CV (PDF)
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card__right">
+            <div class="phone-box">
+              <span class="phone-box__label" data-i18n="contact.phoneLabel">ĐIỆN THOẠI TRỰC TIẾP</span>
+              <div class="phone-box__row">
+                <a href="tel:0384222942" class="phone-box__number">0384 222 942</a>
+                <div class="phone-box__actions">
+                  <button type="button" class="btn btn--pill btn--black btn--sm" id="copyPhoneBtn" data-phone="0384222942">
+                    <span data-i18n="contact.copyBtn">Sao chép</span>
+                  </button>
+                  <a href="tel:0384222942" class="btn btn--pill btn--teal btn--sm" data-i18n="contact.callBtn">
+                    Gọi ngay
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- HƯỚNG DẪN ĐIỀN LINK CÁ NHÂN:
+                 Thay dấu "#" trong href bên dưới bằng đường dẫn Email, GitHub, Facebook thực tế của bạn -->
+            <div class="social-slots">
+              <a href="mailto:email-cua-ban@example.com" class="social-pill" title="Điền Email của bạn tại đây">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>Email (Cập nhật sau)</span>
+              </a>
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill" title="Điền link GitHub của bạn tại đây">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                <span>GitHub (Cập nhật sau)</span>
+              </a>
+              <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="social-pill" title="Điền link Facebook của bạn tại đây">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                <span>Facebook (Cập nhật sau)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        © 2026 <strong>LÊ CÔNG TUẤN ANH</strong> · MSSV: 125000005.
+        <span data-i18n="footer.rights">Minimalist Editorial Portfolio.</span>
+      </p>
+      <button type="button" class="btn btn--pill btn--outline btn--sm back-to-top" id="backToTopBtn">
+        <span data-i18n="footer.top">Lên đầu trang</span> ↑
+      </button>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       GLOBAL MODAL (Achievements, Projects, Showcase Demos)
+       ========================================================= -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-modal-close aria-label="Đóng">✕</button>
+      <div class="modal__media" id="modalMedia"></div>
+      <div class="modal__body">
+        <span class="badge-accent" id="modalBadge"></span>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <div class="modal__tags" id="modalTags"></div>
+        <p class="modal__desc" id="modalDesc"></p>
+        <ul class="modal__highlights" id="modalHighlights"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo copy SĐT -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
